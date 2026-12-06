@@ -366,6 +366,7 @@ Install or disable them dynamically with the `/plugin` command — enabling you 
 - [web-security-guard](./plugins/web-security-guard)
 - [supply-chain-gate](./plugins/supply-chain-gate)
 - [agent-safety-preflight](./plugins/agent-safety-preflight)
+- [skill-safety-check](https://github.com/NoDawnYet/skill-safety-check) - Checks a third-party skill, plugin or MCP tool before you install it: hooks, telemetry, prompt capture, login copying, install-by-URL and prompt injection, with a verdict (install, install trimmed, don't install).
 
 ### MCP Servers
 - [AccInt](https://github.com/maxbaluev/accreted-intelligence) — Local-first Work Model MCP server and Claude Code/Codex/OpenCode plugin. Tools: `acc_retrieve`, `acc_act`; official registry `io.github.maxbaluev/accint`.
